@@ -1,5 +1,3 @@
-# Proje Hakkında Genel Bilgiler
-
 ## Projede Kullanılacak Teknolojiler
 1. Django
 2. 
